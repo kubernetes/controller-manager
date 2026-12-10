@@ -10,11 +10,11 @@ require (
 	github.com/spf13/pflag v1.0.10
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/oauth2 v0.37.0
-	k8s.io/api v0.0.0-20261209033920-04e22f629f1d
-	k8s.io/apimachinery v0.0.0-20261209032303-7745b5fdebc7
-	k8s.io/apiserver v0.0.0-20261209052946-7971723410a5
-	k8s.io/client-go v0.0.0-20261208233105-ef7034e7657b
-	k8s.io/component-base v0.0.0-20261209043822-a170e7f6de0c
+	k8s.io/api v0.38.0-rc.1
+	k8s.io/apimachinery v0.38.0-rc.1
+	k8s.io/apiserver v0.38.0-rc.1
+	k8s.io/client-go v0.38.0-rc.1
+	k8s.io/component-base v0.38.0-rc.1
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 )
@@ -92,7 +92,7 @@ require (
 	gopkg.in/evanphx/json-patch.v4 v4.13.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603 // indirect
-	k8s.io/streaming v0.0.0-20261209030933-c0608bcbb629 // indirect
+	k8s.io/streaming v0.38.0-rc.1 // indirect
 	sigs.k8s.io/apiserver-network-proxy/konnectivity-client v0.37.1 // indirect
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
 	sigs.k8s.io/randfill v1.0.0 // indirect
